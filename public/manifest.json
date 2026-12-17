@@ -1,0 +1,10 @@
+{
+  "name": "Quran Olympiad Adventure",
+  "short_name": "Quran Olympiad",
+  "description": "Bangla Quran Olympiad & Tutor Adventure",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#e6f7ef",
+  "theme_color": "#087a55",
+  "icons": []
+}
