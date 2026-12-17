@@ -24,10 +24,13 @@ jobs:
           distribution: temurin
           java-version: 21
 
-      - name: Install dependencies & build static offline site (out/)
+      - name: Install dependencies & Capacitor
         run: |
           npm install
-          npm run build
+          npm install -D @capacitor/cli @capacitor/core @capacitor/android
+
+      - name: Build static offline site (out/)
+        run: npm run build
 
       - name: Sync Capacitor Android project
         run: |
