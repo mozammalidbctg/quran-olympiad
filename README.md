@@ -26,6 +26,12 @@ npm run build
 ```
 The static website is generated in `out/`. Upload the contents of `out/` to a static hosting provider.
 
+## Free public hosting
+This repository deploys automatically to GitHub Pages whenever changes are pushed to `main`:
+[Open the learning site](https://mozammalidbctg.github.io/quran-olympiad/).
+
+The GitHub Pages workflow builds the static export and publishes it at no hosting cost. To deploy another static host, build locally and upload the contents of `out/`.
+
 ## Olympiad practice features
 - Child-friendly Bengali quiz companion messages.
 - Optional browser text-to-speech for questions, hints, and feedback. Voice quality depends on the Bengali voices installed in the browser/device.
